@@ -1,5 +1,9 @@
 # Enterprise AI Model Router
 
+[![CI](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/actions/workflows/ci.yml)
+
+
+
 Enterprises often send every AI request to the same large model, even when a
 smaller, cheaper model could complete the task. This can increase cost, latency,
 and data exposure. The goal of this project is a policy-aware router that
