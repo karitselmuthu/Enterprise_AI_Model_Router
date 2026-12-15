@@ -1,5 +1,5 @@
 # Enterprise AI Model Router
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_AI_Model_Router?style=flat-square)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/languages)
+**Languages:** [![Python 76.8%](https://img.shields.io/badge/Python-76.8%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/languages) [![HCL 21.5%](https://img.shields.io/badge/HCL-21.5%25-623CE4?style=flat-square)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/languages) [![Shell 1.1%](https://img.shields.io/badge/Shell-1.1%25-4EAA25?style=flat-square)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/languages) [![Dockerfile 0.7%](https://img.shields.io/badge/Dockerfile-0.7%25-2496ED?style=flat-square)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/actions/workflows/ci.yml)
 
