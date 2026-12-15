@@ -1,4 +1,5 @@
 # Enterprise AI Model Router
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Enterprise_AI_Model_Router?style=flat-square)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/languages)
 
 [![CI](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/actions/workflows/ci.yml/badge.svg)](https://github.com/karitselmuthu/Enterprise_AI_Model_Router/actions/workflows/ci.yml)
 
